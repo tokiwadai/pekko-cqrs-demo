@@ -1,0 +1,13 @@
+target/
+project/target/
+project/project/
+
+.idea/
+.bsp/
+.metals/
+.bloop/
+
+*.class
+*.jar
+
+my_session_20260517_1.md
